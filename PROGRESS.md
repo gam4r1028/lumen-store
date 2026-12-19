@@ -39,3 +39,4 @@
 - Включить GitHub Pages через GitHub Actions в Settings → Pages.
 - Создать fine-grained PAT с Contents read/write и Actions read только для репозитория; токен ввести на `/admin/`.
 
+
