@@ -41,6 +41,7 @@ jobs:
       - name: Copy static site files
         run: |
           cp -R css js icons admin manifest.webmanifest sw.js index.html _site/
+          mkdir -p _site/assets
           cp -R assets/. _site/assets/ || true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
@@ -55,3 +56,4 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
