@@ -1,0 +1,5 @@
+[
+  {"title":"Цифровые находки","subtitle":"Полезные сервисы на каждый день","appIds":["dodo-belarus","onliner","yandex-weather"],"gradient":["#1677d2","#6646ce"],"size":"large"},
+  {"title":"Играй с умом","subtitle":"Партия найдётся всегда","appIds":["lichess","2048"],"gradient":["#087f75","#164e83"],"size":"medium"},
+  {"title":"Всё под рукой","subtitle":"Инструменты для работы и творчества","appIds":["squoosh","vk"],"gradient":["#d85c45","#8a388b"],"size":"medium"}
+]

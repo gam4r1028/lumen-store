@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {"id":"dodo-belarus","name":"Додо Пицца","url":"https://dodopizza.by","category":"Покупки","short":"Пицца и доставка","description":"Закажите любимую пиццу с доставкой.","featured":true},
+    {"id":"onliner","name":"Онлайнер","url":"https://www.onliner.by","category":"Новости","short":"Технологии, товары и новости","description":"Каталог товаров, новости и сервисы."},
+    {"id":"yandex-weather","name":"Яндекс Погода","url":"https://yandex.by/pogoda","category":"Прочее","short":"Прогноз погоды","description":"Погода в вашем городе."},
+    {"id":"vk","name":"ВКонтакте","url":"https://vk.com","category":"Соцсети","short":"Общение и музыка","description":"Социальная сеть для общения."},
+    {"id":"max","name":"Макс","url":"https://web.max.ru","category":"Соцсети","short":"Общение рядом","description":"Мессенджер для общения."},
+    {"id":"aviasales-by","name":"Авиасейлс Беларусь","url":"https://www.aviasales.by","category":"Путешествия","short":"Поиск авиабилетов","description":"Сравните билеты и найдите выгодный рейс."},
+    {"id":"lampa","name":"Lampa","url":"https://lampa.mx","category":"Музыка и видео","short":"Кино и сериалы","description":"Каталог фильмов и сериалов."},
+    {"id":"lichess","name":"Lichess","url":"https://lichess.org","category":"Игры","short":"Шахматы онлайн","description":"Играйте в шахматы с друзьями и соперниками."},
+    {"id":"2048","name":"2048","url":"https://play2048.co","category":"Игры","short":"Числовая головоломка","description":"Соединяйте плитки и наберите 2048."},
+    {"id":"squoosh","name":"Squoosh","url":"https://squoosh.app","category":"Инструменты","short":"Оптимизация изображений","description":"Сжимайте изображения прямо в браузере."}
+  ]
+}
