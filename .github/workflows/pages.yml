@@ -36,6 +36,13 @@ jobs:
         with:
           node-version: 20
           cache: npm
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Set site base path
+        run: |
+          SITE_BASE='${{ steps.pages.outputs.base_path }}'
+          if [ -z "$SITE_BASE" ]; then SITE_BASE='/'; else SITE_BASE="${SITE_BASE%/}/"; fi
+          echo "SITE_BASE=$SITE_BASE" >> "$GITHUB_ENV"
       - run: npm ci
       - run: npm run build -- ./_site
       - name: Copy static site files
@@ -43,7 +50,6 @@ jobs:
           cp -R css js icons admin manifest.webmanifest sw.js index.html _site/
           mkdir -p _site/assets
           cp -R assets/. _site/assets/ || true
-      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./_site

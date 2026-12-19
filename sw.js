@@ -1,2 +1,12 @@
-const CACHE="lumen-shell-v1";const SHELL=["/","/index.html","/css/style.css","/js/app.js","/js/config.js","/js/data.js","/manifest.webmanifest","/data/apps.json","/data/featured.json","/data/settings.json","/icons/lumen-512.png","/icons/lumen-180.png"];
-self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL))));self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k))))));self.addEventListener("fetch",e=>{if(e.request.method!=="GET"||new URL(e.request.url).origin!==location.origin)return;e.respondWith(caches.match(e.request).then(hit=>hit||fetch(e.request).then(r=>{if(r.ok)caches.open(CACHE).then(c=>c.put(e.request,r.clone()));return r}).catch(()=>e.request.mode==="navigate"?caches.match("/"):Response.error())))});
+const BASE = new URL(".", self.registration.scope).pathname;
+const CACHE = "lumen-shell-v2";
+const SHELL = ["", "index.html", "css/style.css", "js/app.js", "js/config.js", "js/data.js", "manifest.webmanifest", "data/catalog.json", "data/apps.json", "data/featured.json", "data/settings.json", "icons/lumen-512.png", "icons/lumen-180.png"].map(path => BASE + path);
+self.addEventListener("install", event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL))));
+self.addEventListener("activate", event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key))))));
+self.addEventListener("fetch", event => {
+  if (event.request.method !== "GET" || new URL(event.request.url).origin !== location.origin) return;
+  event.respondWith(caches.match(event.request).then(hit => hit || fetch(event.request).then(response => {
+    if (response.ok && new URL(event.request.url).pathname.startsWith(BASE)) caches.open(CACHE).then(cache => cache.put(event.request, response.clone()));
+    return response;
+  }).catch(() => event.request.mode === "navigate" ? caches.match(BASE) : Response.error())));
+});

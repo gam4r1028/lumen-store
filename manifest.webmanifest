@@ -2,10 +2,10 @@
   "name": "Lumen Store",
   "short_name": "Lumen",
   "description": "Каталог веб-приложений",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f2f2f7",
   "theme_color": "#168cff",
-  "icons": [{"src":"/icons/lumen-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+  "icons": [{"src":"icons/lumen-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
 }

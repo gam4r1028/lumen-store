@@ -4,9 +4,9 @@ Lumen Store — статический каталог веб-приложени�
 
 ## Публикация
 
-1. Создайте публичный репозиторий `<username>.github.io` и загрузите ветку `main`.
+1. Создайте публичный репозиторий и загрузите ветку `main`. Поддерживаются user site (`<username>.github.io`) и project site (`<username>.github.io/<repo>/`); базовый путь workflow определит автоматически.
 2. В Settings → Pages выберите **GitHub Actions**. Workflow `pages.yml` соберёт и опубликует сайт.
-3. После первой публикации откройте `https://<username>.github.io/`.
+3. Откройте URL, который показывает GitHub Pages; для project site он включает имя репозитория в пути.
 
 Каждые шесть часов сборка обновляет автоматически найденные записи. Генерируемые `data/catalog.json`, подробные `data/apps/*.json`, иконки и install pages находятся только в Pages artifact и не коммитятся.
 
@@ -40,3 +40,4 @@ npm run build -- ./_site
 ```
 
 Скопируйте в `_site` статические `index.html`, `css/`, `js/`, `icons/`, `admin/`, `manifest.webmanifest`, `sw.js` и `assets/`. В браузере откройте сайт через локальный HTTP сервер, поскольку service worker и манифест не работают в `file://`.
+
