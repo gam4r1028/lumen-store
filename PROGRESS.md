@@ -40,3 +40,4 @@
 - Создать fine-grained PAT с Contents read/write и Actions read только для репозитория; токен ввести на `/admin/`.
 
 
+

@@ -1,0 +1,25 @@
+name: Предложить приложение
+description: Поделитесь веб-приложением для каталога Lumen Store.
+title: "Предложение: "
+labels: ["предложение"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Ссылка на приложение
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Название
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Комментарий
+      description: Чем полезно это приложение?
+    validations:
+      required: false
