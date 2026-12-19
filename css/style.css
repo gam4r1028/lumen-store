@@ -2,3 +2,4 @@
 .screenshot-row img{width:min(72vw,330px);height:410px;object-fit:cover;border-radius:20px;scroll-snap-align:start;background:var(--surface-2)}.detail-description{white-space:pre-wrap}
 .sheet-dialog{left:50%;transform:translateX(-50%);box-sizing:border-box}.sheet-dialog .detail-button,.sheet-dialog .get-button{display:inline-block;text-decoration:none}.sheet-dialog small{color:var(--muted);line-height:1.45}
 .sheet-dialog .feature-row{margin:0 -22px;padding:4px 22px 10px}.sheet-dialog .screenshot-row img{display:block}
+.app-icon img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
