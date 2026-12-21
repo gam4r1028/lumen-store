@@ -1,1 +1,642 @@
-[]
+[
+  {
+    "id": "youtube-com",
+    "domain": "youtube.com",
+    "url": "https://www.youtube.com/",
+    "name": "YouTube",
+    "short": "YouTube",
+    "category": "Прочее"
+  },
+  {
+    "id": "instagram-com",
+    "domain": "instagram.com",
+    "url": "https://www.instagram.com/",
+    "name": "Instagram",
+    "short": "Instagram",
+    "category": "Прочее"
+  },
+  {
+    "id": "github-com",
+    "domain": "github.com",
+    "url": "https://github.com/",
+    "name": "GitHub",
+    "short": "GitHub",
+    "category": "Прочее"
+  },
+  {
+    "id": "youtu-be",
+    "domain": "youtu.be",
+    "url": "https://www.youtube.com/?feature=youtu.be",
+    "name": "YouTube",
+    "short": "YouTube",
+    "category": "Прочее"
+  },
+  {
+    "id": "pinterest-com",
+    "domain": "pinterest.com",
+    "url": "https://www.pinterest.com/",
+    "name": "Pinterest",
+    "short": "Pinterest",
+    "category": "Прочее"
+  },
+  {
+    "id": "tiktok-com",
+    "domain": "tiktok.com",
+    "url": "https://www.tiktok.com/",
+    "name": "TikTok",
+    "short": "TikTok",
+    "category": "Прочее"
+  },
+  {
+    "id": "myfritz-net",
+    "domain": "myfritz.net",
+    "url": "https://www.myfritz.net/devices/",
+    "name": "MyFRITZ!Net",
+    "short": "MyFRITZ!Net",
+    "category": "Прочее"
+  },
+  {
+    "id": "spotify-com",
+    "domain": "spotify.com",
+    "url": "https://open.spotify.com/",
+    "name": "Spotify",
+    "short": "",
+    "category": "Прочее"
+  },
+  {
+    "id": "opera-com",
+    "domain": "opera.com",
+    "url": "https://www.opera.com/",
+    "name": "Opera",
+    "short": "Opera",
+    "category": "Прочее"
+  },
+  {
+    "id": "t-online-de",
+    "domain": "t-online.de",
+    "url": "https://www.t-online.de/",
+    "name": "t-online.de",
+    "short": "t-online",
+    "category": "Прочее"
+  },
+  {
+    "id": "pushy-io",
+    "domain": "pushy.io",
+    "url": "https://pushy.me/",
+    "name": "Pushy Demo",
+    "short": "Pushy",
+    "category": "Прочее"
+  },
+  {
+    "id": "yandex-net",
+    "domain": "yandex.net",
+    "url": "https://ya.ru/?nr=1&redirect_ts=1797866228.00000",
+    "name": "Яндекс",
+    "short": "Яндекс",
+    "category": "Прочее"
+  },
+  {
+    "id": "tumblr-com",
+    "domain": "tumblr.com",
+    "url": "https://www.tumblr.com/",
+    "name": "Tumblr",
+    "short": "Tumblr",
+    "category": "Прочее"
+  },
+  {
+    "id": "crashlytics-com",
+    "domain": "crashlytics.com",
+    "url": "https://firebase.google.com/products/crashlytics/",
+    "name": "Firebase",
+    "short": "Firebase",
+    "category": "Прочее"
+  },
+  {
+    "id": "ubuntu-com",
+    "domain": "ubuntu.com",
+    "url": "https://ubuntu.com/",
+    "name": "Canonical Ubuntu",
+    "short": "",
+    "category": "Прочее"
+  },
+  {
+    "id": "samsungcloud-com",
+    "domain": "samsungcloud.com",
+    "url": "https://www.samsungcloud.com/en/login",
+    "name": "Samsung Cloud",
+    "short": "Samsung Cloud",
+    "category": "Прочее"
+  },
+  {
+    "id": "soundcloud-com",
+    "domain": "soundcloud.com",
+    "url": "https://soundcloud.com/",
+    "name": "SoundCloud",
+    "short": "SoundCloud",
+    "category": "Прочее"
+  },
+  {
+    "id": "mts-ru",
+    "domain": "mts.ru",
+    "url": "https://moskva.mts.ru/personal",
+    "name": "MTS",
+    "short": "MTS",
+    "category": "Прочее"
+  },
+  {
+    "id": "kaspersky-com",
+    "domain": "kaspersky.com",
+    "url": "https://www.kaspersky.com/",
+    "name": "Kaspersky",
+    "short": "Kaspersky",
+    "category": "Прочее"
+  },
+  {
+    "id": "weather-com",
+    "domain": "weather.com",
+    "url": "https://weather.com/",
+    "name": "The Weather Channel",
+    "short": "Weather.com",
+    "category": "Прочее"
+  },
+  {
+    "id": "bbc-co-uk",
+    "domain": "bbc.co.uk",
+    "url": "https://www.bbc.co.uk/",
+    "name": "BBC",
+    "short": "BBC",
+    "category": "Прочее"
+  },
+  {
+    "id": "xiaomi-com",
+    "domain": "xiaomi.com",
+    "url": "https://www.mi.com/us/",
+    "name": "Xiaomi United States",
+    "short": "Mi Lite US",
+    "category": "Прочее"
+  },
+  {
+    "id": "who-int",
+    "domain": "who.int",
+    "url": "https://www.who.int/",
+    "name": "World Health Organization",
+    "short": "WHO",
+    "category": "Прочее"
+  },
+  {
+    "id": "launchpad-net",
+    "domain": "launchpad.net",
+    "url": "https://launchpad.net/",
+    "name": "Launchpad",
+    "short": "Launchpad",
+    "category": "Прочее"
+  },
+  {
+    "id": "espn-com",
+    "domain": "espn.com",
+    "url": "https://www.espn.com/",
+    "name": "ESPN",
+    "short": "ESPN",
+    "category": "Прочее"
+  },
+  {
+    "id": "tradingview-com",
+    "domain": "tradingview.com",
+    "url": "https://www.tradingview.com/",
+    "name": "TradingView - Analyze Your Chart",
+    "short": "TradingView",
+    "category": "Прочее"
+  },
+  {
+    "id": "ok-ru",
+    "domain": "ok.ru",
+    "url": "https://ok.ru/",
+    "name": "Одноклассники",
+    "short": "ОК",
+    "category": "Прочее"
+  },
+  {
+    "id": "yandex-com",
+    "domain": "yandex.com",
+    "url": "https://yandex.com/",
+    "name": "Yandex",
+    "short": "Yandex",
+    "category": "Прочее"
+  },
+  {
+    "id": "amazontrust-com",
+    "domain": "amazontrust.com",
+    "url": "https://www.amazontrust.com/",
+    "name": "Amazon Trust Services",
+    "short": "Amazon Trust",
+    "category": "Прочее"
+  },
+  {
+    "id": "openstreetmap-org",
+    "domain": "openstreetmap.org",
+    "url": "https://www.openstreetmap.org/",
+    "name": "OpenStreetMap",
+    "short": "OSM",
+    "category": "Прочее"
+  },
+  {
+    "id": "mi-com",
+    "domain": "mi.com",
+    "url": "https://www.mi.com/us/",
+    "name": "Xiaomi United States",
+    "short": "Mi Lite US",
+    "category": "Прочее"
+  },
+  {
+    "id": "substack-com",
+    "domain": "substack.com",
+    "url": "https://substack.com/",
+    "name": "Substack",
+    "short": "Substack",
+    "category": "Прочее"
+  },
+  {
+    "id": "calendly-com",
+    "domain": "calendly.com",
+    "url": "https://calendly.com/",
+    "name": "Calendly",
+    "short": "Calendly",
+    "category": "Прочее"
+  },
+  {
+    "id": "duolingo-com",
+    "domain": "duolingo.com",
+    "url": "https://www.duolingo.com/",
+    "name": "Duolingo",
+    "short": "Duolingo",
+    "category": "Прочее"
+  },
+  {
+    "id": "aol-com",
+    "domain": "aol.com",
+    "url": "https://www.aol.com/",
+    "name": "Aol",
+    "short": "Aol",
+    "category": "Прочее"
+  },
+  {
+    "id": "cursor-sh",
+    "domain": "cursor.sh",
+    "url": "https://cursor.com/",
+    "name": "Cursor",
+    "short": "Cursor",
+    "category": "Прочее"
+  },
+  {
+    "id": "businessinsider-com",
+    "domain": "businessinsider.com",
+    "url": "https://www.businessinsider.com/",
+    "name": "Business Insider",
+    "short": "BI",
+    "category": "Прочее"
+  },
+  {
+    "id": "eventbrite-com",
+    "domain": "eventbrite.com",
+    "url": "https://www.eventbrite.com/",
+    "name": "Eventbrite",
+    "short": "",
+    "category": "Прочее"
+  },
+  {
+    "id": "cornell-edu",
+    "domain": "cornell.edu",
+    "url": "https://www.cornell.edu/",
+    "name": "Cornell University",
+    "short": "Cornell",
+    "category": "Прочее"
+  },
+  {
+    "id": "capcut-com",
+    "domain": "capcut.com",
+    "url": "https://www.capcut.com/",
+    "name": "CapCut Web",
+    "short": "CapCut Web",
+    "category": "Прочее"
+  },
+  {
+    "id": "threads-com",
+    "domain": "threads.com",
+    "url": "https://www.threads.com/",
+    "name": "Threads",
+    "short": "Threads",
+    "category": "Прочее"
+  },
+  {
+    "id": "eset-com",
+    "domain": "eset.com",
+    "url": "https://www.eset.com/us/",
+    "name": "Antivirus & cyber security for Windows, Android or Mac | ESET",
+    "short": "ESET",
+    "category": "Прочее"
+  },
+  {
+    "id": "cbsnews-com",
+    "domain": "cbsnews.com",
+    "url": "https://www.cbsnews.com/",
+    "name": "CBS News",
+    "short": "CBS News",
+    "category": "Прочее"
+  },
+  {
+    "id": "vercel-app",
+    "domain": "vercel.app",
+    "url": "https://vercel.com/",
+    "name": "Vercel",
+    "short": "Vercel",
+    "category": "Прочее"
+  },
+  {
+    "id": "ddnss-de",
+    "domain": "ddnss.de",
+    "url": "https://ddnss.de/",
+    "name": "ddnss.de – DynDNS",
+    "short": "ddnss.de",
+    "category": "Прочее"
+  },
+  {
+    "id": "uol-com-br",
+    "domain": "uol.com.br",
+    "url": "https://www.uol.com.br/",
+    "name": "UOL - O melhor conteúdo",
+    "short": "UOL",
+    "category": "Прочее"
+  },
+  {
+    "id": "supabase-co",
+    "domain": "supabase.co",
+    "url": "https://supabase.com/",
+    "name": "Supabase",
+    "short": "Supabase",
+    "category": "Прочее"
+  },
+  {
+    "id": "mdpi-com",
+    "domain": "mdpi.com",
+    "url": "https://www.mdpi.com/",
+    "name": "MDPI",
+    "short": "MDPI",
+    "category": "Прочее"
+  },
+  {
+    "id": "time-com",
+    "domain": "time.com",
+    "url": "https://time.com/",
+    "name": "TIME",
+    "short": "TIME",
+    "category": "Прочее"
+  },
+  {
+    "id": "hotjar-com",
+    "domain": "hotjar.com",
+    "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection",
+    "name": "Contentsquare",
+    "short": "Contentsquare",
+    "category": "Прочее"
+  },
+  {
+    "id": "optimizely-com",
+    "domain": "optimizely.com",
+    "url": "https://www.optimizely.com/",
+    "name": "Optimizely",
+    "short": "Optimizely",
+    "category": "Прочее"
+  },
+  {
+    "id": "elpais-com",
+    "domain": "elpais.com",
+    "url": "https://elpais.com/us/",
+    "name": "EL PAÍS: el periódico global",
+    "short": "EL PAÍS",
+    "category": "Прочее"
+  },
+  {
+    "id": "xhamster-com",
+    "domain": "xhamster.com",
+    "url": "https://xhamster.com/",
+    "name": "xHamster",
+    "short": "xHamster",
+    "category": "Прочее"
+  },
+  {
+    "id": "spiegel-de",
+    "domain": "spiegel.de",
+    "url": "https://www.spiegel.de/",
+    "name": "DER SPIEGEL",
+    "short": "SPIEGEL",
+    "category": "Прочее"
+  },
+  {
+    "id": "auvik-com",
+    "domain": "auvik.com",
+    "url": "https://www.auvik.com/",
+    "name": "Auvik",
+    "short": "Auvik",
+    "category": "Прочее"
+  },
+  {
+    "id": "lemonde-fr",
+    "domain": "lemonde.fr",
+    "url": "https://www.lemonde.fr/en/",
+    "name": "Le Monde",
+    "short": "Le Monde",
+    "category": "Прочее"
+  },
+  {
+    "id": "chess-com",
+    "domain": "chess.com",
+    "url": "https://www.chess.com/",
+    "name": "Chess - Play & Learn",
+    "short": "Chess",
+    "category": "Прочее"
+  },
+  {
+    "id": "pinimg-com",
+    "domain": "pinimg.com",
+    "url": "https://www.pinterest.com/",
+    "name": "Pinterest",
+    "short": "Pinterest",
+    "category": "Прочее"
+  },
+  {
+    "id": "ya-ru",
+    "domain": "ya.ru",
+    "url": "https://ya.ru/?nr=1&redirect_ts=1797866326.00000",
+    "name": "Яндекс",
+    "short": "Яндекс",
+    "category": "Прочее"
+  },
+  {
+    "id": "ivi-ru",
+    "domain": "ivi.ru",
+    "url": "https://www.ivi.tv/",
+    "name": "онлайн-кинотеатр",
+    "short": "ivi.ru",
+    "category": "Прочее"
+  },
+  {
+    "id": "erome-com",
+    "domain": "erome.com",
+    "url": "https://www.erome.com/",
+    "name": "Erome",
+    "short": "Erome",
+    "category": "Прочее"
+  },
+  {
+    "id": "frontiersin-org",
+    "domain": "frontiersin.org",
+    "url": "https://www.frontiersin.org/",
+    "name": "Frontiers | Research Publisher",
+    "short": "Frontiers",
+    "category": "Прочее"
+  },
+  {
+    "id": "nintendo-com",
+    "domain": "nintendo.com",
+    "url": "https://www.nintendo.com/us/",
+    "name": "Nintendo.com",
+    "short": "Nintendo.com",
+    "category": "Прочее"
+  },
+  {
+    "id": "wp-pl",
+    "domain": "wp.pl",
+    "url": "https://www.wp.pl/",
+    "name": "Wirtualna Polska",
+    "short": "WP",
+    "category": "Прочее"
+  },
+  {
+    "id": "focus-de",
+    "domain": "focus.de",
+    "url": "https://www.focus.de/",
+    "name": "FOCUS online - Nachrichten",
+    "short": "FOCUS.de",
+    "category": "Прочее"
+  },
+  {
+    "id": "disneyplus-com",
+    "domain": "disneyplus.com",
+    "url": "https://www.disneyplus.com/",
+    "name": "Disney+",
+    "short": "Disney+",
+    "category": "Прочее"
+  },
+  {
+    "id": "health-mil",
+    "domain": "health.mil",
+    "url": "https://health.mil/",
+    "name": "MHS Home | Health.mil",
+    "short": "Health.mil",
+    "category": "Прочее"
+  },
+  {
+    "id": "rutube-ru",
+    "domain": "rutube.ru",
+    "url": "https://rutube.ru/",
+    "name": "Rutube",
+    "short": "Rutube",
+    "category": "Прочее"
+  },
+  {
+    "id": "xvideos-com",
+    "domain": "xvideos.com",
+    "url": "https://www.xvideos.com/",
+    "name": "XVideos",
+    "short": "",
+    "category": "Прочее"
+  },
+  {
+    "id": "figma-com",
+    "domain": "figma.com",
+    "url": "https://www.figma.com/",
+    "name": "Figma",
+    "short": "",
+    "category": "Прочее"
+  },
+  {
+    "id": "poki-com",
+    "domain": "poki.com",
+    "url": "https://poki.com/",
+    "name": "Poki",
+    "short": "Poki",
+    "category": "Прочее"
+  },
+  {
+    "id": "jetbrains-com",
+    "domain": "jetbrains.com",
+    "url": "https://www.jetbrains.com/",
+    "name": "JetBrains",
+    "short": "JetBrains",
+    "category": "Прочее"
+  },
+  {
+    "id": "otto-de",
+    "domain": "otto.de",
+    "url": "https://www.otto.de/",
+    "name": "OTTO - Mode & Fashion-Shopping",
+    "short": "OTTO",
+    "category": "Прочее"
+  },
+  {
+    "id": "onet-pl",
+    "domain": "onet.pl",
+    "url": "https://www.onet.pl/",
+    "name": "Onet.pl",
+    "short": "Onet",
+    "category": "Прочее"
+  },
+  {
+    "id": "patreon-com",
+    "domain": "patreon.com",
+    "url": "https://www.patreon.com/",
+    "name": "Patreon",
+    "short": "",
+    "category": "Прочее"
+  },
+  {
+    "id": "pbs-org",
+    "domain": "pbs.org",
+    "url": "https://www.pbs.org/",
+    "name": "PBS Video",
+    "short": "PBS Video",
+    "category": "Прочее"
+  },
+  {
+    "id": "xhamster46-desi",
+    "domain": "xhamster46.desi",
+    "url": "https://xhamster46.desi/",
+    "name": "xHamster",
+    "short": "xHamster",
+    "category": "Прочее"
+  },
+  {
+    "id": "warnerbros-com",
+    "domain": "warnerbros.com",
+    "url": "https://www.warnerbros.com/",
+    "name": "Warner Bros.",
+    "short": "WB",
+    "category": "Прочее"
+  },
+  {
+    "id": "xnxx-com",
+    "domain": "xnxx.com",
+    "url": "https://www.xnxx.com/",
+    "name": "XNXX.COM",
+    "short": "",
+    "category": "Прочее"
+  },
+  {
+    "id": "yandex-com-tr",
+    "domain": "yandex.com.tr",
+    "url": "https://yandex.com.tr/",
+    "name": "Yandex",
+    "short": "Yandex",
+    "category": "Прочее"
+  }
+]
